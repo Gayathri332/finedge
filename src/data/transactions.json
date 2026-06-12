@@ -1,0 +1,57 @@
+[
+  {
+    "id": "txn-seed-001",
+    "userId": "user-seed-001",
+    "type": "income",
+    "category": "salary",
+    "amount": 75000,
+    "description": "Monthly salary",
+    "date": "2025-01-01T00:00:00.000Z",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "txn-seed-002",
+    "userId": "user-seed-001",
+    "type": "expense",
+    "category": "food",
+    "amount": 3500,
+    "description": "Grocery shopping",
+    "date": "2025-01-05T00:00:00.000Z",
+    "createdAt": "2025-01-05T00:00:00.000Z",
+    "updatedAt": "2025-01-05T00:00:00.000Z"
+  },
+  {
+    "id": "txn-seed-003",
+    "userId": "user-seed-001",
+    "type": "expense",
+    "category": "transport",
+    "amount": 1200,
+    "description": "Uber rides",
+    "date": "2025-01-10T00:00:00.000Z",
+    "createdAt": "2025-01-10T00:00:00.000Z",
+    "updatedAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "txn-seed-004",
+    "userId": "user-seed-001",
+    "type": "income",
+    "category": "freelance",
+    "amount": 15000,
+    "description": "Freelance project payment",
+    "date": "2025-01-15T00:00:00.000Z",
+    "createdAt": "2025-01-15T00:00:00.000Z",
+    "updatedAt": "2025-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "txn-seed-005",
+    "userId": "user-seed-001",
+    "type": "expense",
+    "category": "entertainment",
+    "amount": 2000,
+    "description": "Netflix and Spotify subscriptions",
+    "date": "2025-01-20T00:00:00.000Z",
+    "createdAt": "2025-01-20T00:00:00.000Z",
+    "updatedAt": "2025-01-20T00:00:00.000Z"
+  }
+]
